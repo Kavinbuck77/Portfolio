@@ -2,13 +2,7 @@
 
 A standalone personal portfolio for Kavin K K, featuring scroll-driven cinematic transitions, an interactive generative sculpture, project showcases, an academic profile, and contact information.
 
-## Run locally
-
-Open `public/index.html` in your browser, or serve the directory:
-
-```bash
-python -m http.server 8000 --directory public
-```
+Website Link: kavin-portfolio-oywc.onrender.com
 
 Then visit http://localhost:8000.
 
