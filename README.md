@@ -2,7 +2,7 @@
 
 A standalone personal portfolio for Kavin K K, featuring scroll-driven cinematic transitions, an interactive generative sculpture, project showcases, an academic profile, and contact information.
 
-Website Link: kavin-portfolio-oywc.onrender.com
+**Live Website:** [kavin-portfolio-oywc.onrender.com](https://kavin-portfolio-oywc.onrender.com/)
 
 ## Deploy to Render
 
