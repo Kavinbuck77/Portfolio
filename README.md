@@ -4,8 +4,6 @@ A standalone personal portfolio for Kavin K K, featuring scroll-driven cinematic
 
 Website Link: kavin-portfolio-oywc.onrender.com
 
-Then visit http://localhost:8000.
-
 ## Deploy to Render
 
 1. Push this directory to a GitHub repository.
